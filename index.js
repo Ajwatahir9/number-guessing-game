@@ -1,10 +1,16 @@
 
 
 const secretNumber = Math.floor(Math.random() *100)+1;
-console.log("Secret Number:" , secretNumber);
 const Guess = document.getElementById('guess');
 const checkBtn = document.getElementById('checkbtn');
 const message = document.getElementById('message');
+
+document.addEventListener("contextmenu", function(e) {
+    e.preventDefault();
+    alert("Right-click is disabled on this page!");
+});
+
+
 
 checkBtn.addEventListener('click',function(){
     const userGuess = Number(Guess.value);
